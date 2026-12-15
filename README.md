@@ -2,7 +2,7 @@
 
 ## 💫 About Me
 
-### PROJECT MANAGER | CLOUD/INFRASTRUCTURE ENGINEER
+### Project Manager Professional | Cloud Platforms Engineer
 
 ### **Overview**
 
