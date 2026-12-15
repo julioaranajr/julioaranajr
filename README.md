@@ -89,8 +89,5 @@
 
 - 😴 I am busy with Cloud Systems Engineering.
 - 👩‍💻 I design, automate, secure and deploy cloud systems.
-- 🔭 I’m currently working on **Improve MySelf**
-- 💬 Ask me about Tech, Fly Drones, Travel, Music and Good Food.
-- 📫 How to reach me: You can reach me by email or my social platforms.
 - ⚡ I love outdoors, adventure, dance, travel, fly drones, music, football, coffe and rum.
 
